@@ -1,5 +1,5 @@
 variable "bucket_name" {
-  description = "shreyassangais3bucket"
+  description = "shreyassangaisbucket"
   type        = string
 }
 
